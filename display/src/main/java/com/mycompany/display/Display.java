@@ -101,5 +101,6 @@ public class Display {
             }
         }
         System.out.println("Goodbye!");
+        System.err.println("Mana mammmmmm?");
     }
 }
